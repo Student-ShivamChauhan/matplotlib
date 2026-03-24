@@ -23,6 +23,8 @@ Other attributes of the dash may also be set either with the relevant method
 `~.Line2D.set_gapcolor`) or by passing the property through a plotting
 function.
 """
+# sphinx_gallery_thumbnail_number = 1
+
 import matplotlib.pyplot as plt
 import numpy as np
 

@@ -1,10 +1,13 @@
 """
-====================
+========================
 Horizontal bar chart
-====================
+========================
 
 This example showcases a simple horizontal bar chart.
 """
+
+# sphinx_gallery_thumbnail_number = 1
+
 import matplotlib.pyplot as plt
 
 fig, ax = plt.subplots()
